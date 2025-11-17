@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+<script>
+    // const result = "криптомания"
+    //
+    // const text = result
+    // const maxLength = 5
+    //
+    // function truncate(text, maxLength) {
+    //     if (text.length <= maxLength) {
+    //         return text
+    //     }
+    //     else {
+    //         return text.slice(0, maxLength) + "..."
+    //     }
+    // }
+    // console.log(truncate(text, maxLength))
+    // console.log(truncate("hello", 3))
+    // console.log(truncate("трататата", maxLength))
+
+    // const text = "Яблоко"
+    // function countVowels(text) {
+    //     const vowelRegex = /[аеёиоуыэюя]/gi
+    //     const matches = text.match(vowelRegex)
+    //     return matches ? matches.length : 0
+    // }
+    // console.log(countVowels(text))
+    // console.log(countVowels("Якорь"))
+    // function formatName(fullName) {
+    //     const words = fullName.trim().split(/\s+/);
+    //
+    //     if (words.length < 2) {
+    //         return fullName.trim();
+    //     }
+    //
+    //     const firstName = words[0];
+    //     const lastName = words[1];
+    //
+    //     const formattedFirstName = firstName.charAt(0).toUpperCase() + firstName.slice(1).toLowerCase();
+    //     const formattedLastName = lastName.charAt(0).toUpperCase() + lastName.slice(1).toLowerCase();
+    //
+    //     return `${formattedLastName}, ${formattedFirstName}`;
+    // }
+    // console.log(formatName("Александр Македонский"))
+    // console.log(formatName("Мария константиновна"))
+    function generatePassword(length) {
+        const chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*';
+        let password = '';
+
+        for (let i = 0; i < length; i++) {
+            password += chars[Math.floor(Math.random() * chars.length)];
+        }
+
+        return password;
+    }
+    console.log(generatePassword(5))
+</script>
+</body>
+</html>
